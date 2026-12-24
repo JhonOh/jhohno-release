@@ -1,17 +1,23 @@
 {
- "code": 4,
+ "code": 5,
  "apk": {
-  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app4/Jhohno.apk",
+  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app5/Jhohno.apk",
   "size": 178006048,
-  "sha1": "6841d8dad6b7f70799cbbd0ba46353747f08d709",
-  "patches": {}
+  "sha1": "1a5c152df3a1c83820c02672508aab62813e9757",
+  "patches": {
+   "4": {
+    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app5/from4.patch",
+    "size": 4688552
+   }
+  }
  },
  "pieces": {
-  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app4/pieces.json",
-  "sha1": "7257d02b80fccf495c0d99d27ff593ca78165a89"
+  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app5/pieces.json",
+  "sha1": "1d23027abe1b659adaa29c38e2afbc1d35c964c6"
  },
  "packs": [
-  "https://github.com/JhonOh/jhohno-release/releases/download/app4/app4_0.bin"
+  "https://github.com/JhonOh/jhohno-release/releases/download/app4/app4_0.bin",
+  "https://github.com/JhonOh/jhohno-release/releases/download/app5/app5_0.bin"
  ],
- "total": 1844574170
+ "total": 1844574173
 }
