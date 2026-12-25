@@ -1,34 +1,35 @@
 {
- "code": 8,
+ "code": 9,
  "apk": {
-  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app8/Jhohno.apk",
+  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app9/Jhohno.apk",
   "size": 178038816,
-  "sha1": "893df435a8a00072c5326d588bde55182698a6ef",
+  "sha1": "d5af87096fce0b7878f5473918f633d85cd16778",
   "patches": {
+   "8": {
+    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app9/from8.patch",
+    "size": 2704089
+   },
    "7": {
-    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app8/from7.patch",
-    "size": 8404040
+    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app9/from7.patch",
+    "size": 8358161
    },
    "6": {
-    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app8/from6.patch",
-    "size": 8718147
-   },
-   "5": {
-    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app8/from5.patch",
-    "size": 8319893
+    "url": "https://github.com/JhonOh/jhohno-release/releases/download/app9/from6.patch",
+    "size": 8676108
    }
   }
  },
  "pieces": {
-  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app8/pieces.json",
-  "sha1": "a6b17f795cc0f95967e85c55df5207dd4c282e3c"
+  "url": "https://github.com/JhonOh/jhohno-release/releases/download/app9/pieces.json",
+  "sha1": "ff4471c012e53f0232251c3524a584015c6184bf"
  },
  "packs": [
   "https://github.com/JhonOh/jhohno-release/releases/download/app4/app4_0.bin",
   "https://github.com/JhonOh/jhohno-release/releases/download/app5/app5_0.bin",
   "https://github.com/JhonOh/jhohno-release/releases/download/app6/app6_0.bin",
   "https://github.com/JhonOh/jhohno-release/releases/download/app7/app7_0.bin",
-  "https://github.com/JhonOh/jhohno-release/releases/download/app8/app8_0.bin"
+  "https://github.com/JhonOh/jhohno-release/releases/download/app8/app8_0.bin",
+  "https://github.com/JhonOh/jhohno-release/releases/download/app9/app9_0.bin"
  ],
- "total": 1844606941
+ "total": 1844606939
 }
